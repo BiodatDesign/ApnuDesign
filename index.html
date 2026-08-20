@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ApnuDesign.in - Creative Design Maker</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#faf8ff;
+    color:#21152f;
+}
+
+header{
+    background:white;
+    padding:18px 7%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-bottom:1px solid #eee;
+}
+
+.logo{
+    font-size:25px;
+    font-weight:bold;
+    color:#7c3aed;
+}
+
+.logo span{
+    color:#ec4899;
+}
+
+nav a{
+    margin:0 12px;
+    text-decoration:none;
+    color:#444;
+    font-weight:600;
+}
+
+.btn{
+    background:linear-gradient(135deg,#7c3aed,#ec4899);
+    color:white;
+    border:0;
+    padding:12px 20px;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.hero{
+    padding:75px 7%;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+    background:linear-gradient(135deg,#fff5fb,#f5f0ff);
+}
+
+.hero h1{
+    font-size:55px;
+    line-height:1.1;
+    margin:20px 0;
+}
+
+.hero h1 span{
+    color:#7c3aed;
+}
+
+.hero p{
+    font-size:18px;
+    color:#666;
+    line-height:1.7;
+}
+
+.hero-buttons{
+    margin-top:25px;
+}
+
+.card-preview{
+    background:white;
+    padding:25px;
+    border-radius:25px;
+    box-shadow:0 20px 60px rgba(80,40,120,.15);
+}
+
+.invitation{
+    min-height:430px;
+    border-radius:18px;
+    padding:45px 25px;
+    text-align:center;
+    background:linear-gradient(145deg,#fffaf0,#fff,#f7edff);
+    border:8px solid white;
+    outline:1px solid #e6d8f5;
+}
+
+.invitation h2{
+    color:#7c3aed;
+    font-family:Georgia,serif;
+    font-size:32px;
+    margin:20px 0;
+}
+
+.invitation p{
+    font-size:15px;
+}
+
+section{
+    padding:65px 7%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:35px;
+}
+
+.section-title h2{
+    font-size:35px;
+    margin-bottom:10px;
+}
+
+.section-title p{
+    color:#777;
+}
+
+.tools{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.tool{
+    background:white;
+    padding:25px;
+    border-radius:18px;
+    border:1px solid #eee;
+    transition:.2s;
+}
+
+.tool:hover{
+    transform:translateY(-5px);
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+}
+
+.icon{
+    width:55px;
+    height:55px;
+    border-radius:15px;
+    background:#f1e8ff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:27px;
+}
+
+.tool h3{
+    margin:15px 0 8px;
+}
+
+.tool p{
+    color:#777;
+    line-height:1.6;
+    margin-bottom:15px;
+}
+
+.ai{
+    background:linear-gradient(135deg,#211536,#47217d);
+    color:white;
+    border-radius:25px;
+    padding:45px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:35px;
+    align-items:center;
+}
+
+.ai p{
+    color:#ddd;
+    line-height:1.7;
+    margin-top:15px;
+}
+
+.ai-box{
+    background:white;
+    padding:20px;
+    border-radius:18px;
+    color:#222;
+}
+
+textarea{
+    width:100%;
+    min-height:120px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    padding:12px;
+    font-size:15px;
+    resize:none;
+}
+
+.templates{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:18px;
+}
+
+.template{
+    background:white;
+    border-radius:16px;
+    overflow:hidden;
+    border:1px solid #eee;
+}
+
+.template-img{
+    height:220px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:45px;
+}
+
+.t1{
+    background:#ffeaf3;
+}
+
+.t2{
+    background:#fff4d8;
+}
+
+.t3{
+    background:#e9f1ff;
+}
+
+.t4{
+    background:#eee8ff;
+}
+
+.template h3{
+    padding:15px;
+}
+
+footer{
+    background:#1d142b;
+    color:white;
+    padding:35px 7%;
+    text-align:center;
+}
+
+footer p{
+    color:#aaa;
+    margin-top:8px;
+}
+
+@media(max-width:800px){
+
+    nav{
+        display:none;
+    }
+
+    .hero{
+        grid-template-columns:1fr;
+    }
+
+    .hero h1{
+        font-size:42px;
+    }
+
+    .tools{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .templates{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .ai{
+        grid-template-columns:1fr;
+    }
+}
+
+@media(max-width:550px){
+
+    .tools,
+    .templates{
+        grid-template-columns:1fr;
+    }
+
+    .hero{
+        padding:50px 5%;
+    }
+
+    section{
+        padding:45px 5%;
+    }
+
+    header{
+        padding:15px 5%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+Apnu<span>Design</span>.in
+</div>
+
+<nav>
+<a href="#tools">Tools</a>
+<a href="#templates">Templates</a>
+<a href="#ai">AI Design</a>
+</nav>
+
+<button class="btn" onclick="startDesign()">
+Create Design
+</button>
+
+</header>
+
+
+<section class="hero">
+
+<div>
+
+<p>✨ સરળ • ઝડપી • Creative</p>
+
+<h1>
+તમારી કલ્પના,<br>
+<span>તમારી Design!</span>
+</h1>
+
+<p>
+Marriage Bio-Data, Job Bio-Data, લગ્ન કંકોતરી,
+Invitation Card અને Birthday Card સરળતાથી બનાવો.
+</p>
+
+<div class="hero-buttons">
+
+<button class="btn" onclick="startDesign()">
+🚀 Design બનાવો
+</button>
+
+</div>
+
+</div>
+
+
+<div class="card-preview">
+
+<div class="invitation">
+
+<div style="font-size:35px;">✦ ✦ ✦</div>
+
+<p>શુભ વિવાહ</p>
+
+<h2>લગ્ન કંકોતરી</h2>
+
+<p>
+આપના શુભ આશીર્વાદ સાથે<br>
+અમારા શુભ પ્રસંગે<br>
+આપનું હાર્દિક સ્વાગત છે.
+</p>
+
+<div style="font-size:40px;margin-top:25px;">
+💍
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section id="tools">
+
+<div class="section-title">
+
+<h2>Creative Tools</h2>
+
+<p>
+તમારી જરૂરિયાત પ્રમાણે Design બનાવો
+</p>
+
+</div>
+
+
+<div class="tools">
+
+
+<div class="tool">
+
+<div class="icon">💍</div>
+
+<h3>Marriage Bio-Data</h3>
+
+<p>
+સુંદર Marriage Bio-Data સરળતાથી બનાવો.
+</p>
+
+<button class="btn" onclick="startDesign('Marriage Bio-Data')">
+Create Now
+</button>
+
+</div>
+
+
+
+<div class="tool">
+
+<div class="icon">💼</div>
+
+<h3>Job Bio-Data</h3>
+
+<p>
+Professional Job Bio-Data અને Resume બનાવો.
+</p>
+
+<button class="btn" onclick="startDesign('Job Bio-Data')">
+Create Now
+</button>
+
+</div>
+
+
+
+<div class="tool">
+
+<div class="icon">💒</div>
+
+<h3>Marriage Kankotri</h3>
+
+<p>
+Gujarati લગ્ન કંકોતરી સુંદર Design સાથે બનાવો.
+</p>
+
+<button class="btn" onclick="startDesign('Marriage Kankotri')">
+Create Now
+</button>
+
+</div>
+
+
+
+<div class="tool">
+
+<div class="icon">💌</div>
+
+<h3>Invitation Card</h3>
+
+<p>
+દરેક પ્રસંગ માટે Creative Invitation બનાવો.
+</p>
+
+<button class="btn" onclick="startDesign('Invitation Card')">
+Create Now
+</button>
+
+</div>
+
+
+
+<div class="tool">
+
+<div class="icon">🎂</div>
+
+<h3>Birthday Card</h3>
+
+<p>
+નામ, ફોટો અને Message સાથે Birthday Card બનાવો.
+</p>
+
+<button class="btn" onclick="startDesign('Birthday Card')">
+Create Now
+</button>
+
+</div>
+
+
+
+<div class="tool">
+
+<div class="icon">🤖</div>
+
+<h3>AI Design Assistant</h3>
+
+<p>
+AIની મદદથી Design અને wording ideas મેળવો.
+</p>
+
+<button class="btn" onclick="goAI()">
+Try AI
+</button>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+<section id="ai">
+
+<div class="ai">
+
+<div>
+
+<h2>🤖 AI Design Assistant</h2>
+
+<p>
+તમારે કઈ Design જોઈએ છે તે લખો.
+AI તમને Design style, colour અને wording માટે suggestion આપશે.
+</p>
+
+</div>
+
+
+<div class="ai-box">
+
+<textarea id="aiText"
+placeholder="ઉદાહરણ: મારી દીકરીના લગ્ન માટે Royal Gujarati કંકોતરી જોઈએ...">
+</textarea>
+
+<br><br>
+
+<button class="btn" style="width:100%;" onclick="aiSuggest()">
+✨ AI Suggest Design
+</button>
+
+<p id="aiResult"
+style="display:none;color:#555;background:#f7f2ff;padding:15px;border-radius:10px;margin-top:15px;">
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<section id="templates">
+
+<div class="section-title">
+
+<h2>Popular Templates</h2>
+
+<p>
+તમારી પસંદગીનું Template પસંદ કરો
+</p>
+
+</div>
+
+
+<div class="templates">
+
+
+<div class="template">
+
+<div class="template-img t1">
+💍
+</div>
+
+<h3>Royal Wedding</h3>
+
+</div>
+
+
+<div class="template">
+
+<div class="template-img t2">
+🌸
+</div>
+
+<h3>Gujarati Kankotri</h3>
+
+</div>
+
+
+<div class="template">
+
+<div class="template-img t3">
+💼
+</div>
+
+<h3>Modern Resume</h3>
+
+</div>
+
+
+<div class="template">
+
+<div class="template-img t4">
+🎂
+</div>
+
+<h3>Birthday Card</h3>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+<footer>
+
+<strong>ApnuDesign.in</strong>
+
+<p>
+તમારી કલ્પના, તમારી Design!
+</p>
+
+<p>
+© 2026 ApnuDesign.in
+</p>
+
+</footer>
+
+
+
+<script>
+
+function startDesign(type="Design"){
+
+alert(
+type +
+" Maker તૈયાર કરવામાં આવશે.\\n\\nઆગળના versionમાં Template → Details → Preview → Download system જોડાશે."
+);
+
+}
+
+
+function goAI(){
+
+document
+.getElementById("ai")
+.scrollIntoView({
+behavior:"smooth"
+});
+
+}
+
+
+function aiSuggest(){
+
+let text =
+document.getElementById("aiText").value;
+
+let result =
+document.getElementById("aiResult");
+
+if(text.trim()==""){
+
+result.style.display="block";
+
+result.innerHTML=
+"કૃપા કરીને તમારી Designની જરૂરિયાત લખો.";
+
+return;
+
+}
+
+result.style.display="block";
+
+result.innerHTML=
+"<strong>✨ AI Design Suggestion</strong><br><br>" +
+
+"🎨 Colour: Cream + Maroon + Gold<br>" +
+
+"✍️ Font: Elegant Gujarati Style<br>" +
+
+"🪷 Style: Traditional Royal Design<br>" +
+
+"✨ Border: Floral Wedding Border<br><br>" +
+
+"<strong>Suggested Message:</strong><br>" +
+
+"આપના શુભ આશીર્વાદ સાથે અમારા શુભ પ્રસંગે આપનું હાર્દિક સ્વાગત છે.";
+
+}
+
+</script>
+
+</body>
+
+</html>
